@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-26T05:46:16.989Z",
-  "banner": "banner-f5f6bc051e952488.svg",
-  "bannerLight": "banner-light-f5f6bc051e952488.svg",
-  "wallpaper": "wallpaper-f5f6bc051e952488.svg",
+  "generatedAt": "2026-12-26T12:55:33.792Z",
+  "banner": "banner-6b1f3a858b22b3da.svg",
+  "bannerLight": "banner-light-6b1f3a858b22b3da.svg",
+  "wallpaper": "wallpaper-6b1f3a858b22b3da.svg",
   "cards": {
     "wallpaper": {
-      "dark": "work-wallpaper-dark-f5f6bc051e952488.svg",
-      "light": "work-wallpaper-light-f5f6bc051e952488.svg"
+      "dark": "work-wallpaper-dark-6b1f3a858b22b3da.svg",
+      "light": "work-wallpaper-light-6b1f3a858b22b3da.svg"
     },
     "riden": {
-      "dark": "work-riden-dark-f5f6bc051e952488.svg",
-      "light": "work-riden-light-f5f6bc051e952488.svg"
+      "dark": "work-riden-dark-6b1f3a858b22b3da.svg",
+      "light": "work-riden-light-6b1f3a858b22b3da.svg"
     },
     "imagegen": {
-      "dark": "work-imagegen-dark-f5f6bc051e952488.svg",
-      "light": "work-imagegen-light-f5f6bc051e952488.svg"
+      "dark": "work-imagegen-dark-6b1f3a858b22b3da.svg",
+      "light": "work-imagegen-light-6b1f3a858b22b3da.svg"
     }
   },
   "toolkit": {
-    "dark": "toolkit-dark-f5f6bc051e952488.svg",
-    "light": "toolkit-light-f5f6bc051e952488.svg"
+    "dark": "toolkit-dark-6b1f3a858b22b3da.svg",
+    "light": "toolkit-light-6b1f3a858b22b3da.svg"
   },
-  "shareURL": "https://beilusm.github.io/material-you-wallpaper/#wallpaper=WzEsImJlbnRvIiwxNjAwLDY0MCwiIzIzMmIyNyIsIiMxMzE3MTUiLDMsLTM5LDAuMzE5ODMxNzgzODc4NDYwMzQsMSx0cnVlLHRydWUsMCwyMTA0MzE2MTFd",
+  "shareURL": "https://beilusm.github.io/material-you-wallpaper/#wallpaper=WzEsInByaXNtcyIsMTYwMCw2NDAsIiM1MzcwNjAiLCIjZTJlY2U2Iiw0LDE0LDAuMzY0Mjk1NTY4Njc5NzM0NjcsMSx0cnVlLHRydWUsMCwxNTc3ODM3ODEyXQ",
   "state": {
-    "artMode": "bento",
+    "artMode": "prisms",
     "targetW": 1600,
     "targetH": 640,
-    "color1": "#232b27",
-    "color2": "#131715",
-    "bandCount": 3,
-    "angle": -39,
-    "curvature": 0.31983178387846034,
+    "color1": "#537060",
+    "color2": "#e2ece6",
+    "bandCount": 4,
+    "angle": 14,
+    "curvature": 0.36429556867973467,
     "harmonics": 1,
     "hasShadow": true,
     "useGradient": true,
     "grain": 0,
-    "seed": 210431611
+    "seed": 1577837812
   }
 }
