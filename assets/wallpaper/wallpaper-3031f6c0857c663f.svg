@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="640" viewBox="0 0 1600 640">
+<title>Material You Wallpaper - prisms</title>
+<defs><linearGradient id="background" gradientUnits="userSpaceOnUse" x1="-39.7556" y1="1286.0283" x2="1639.7556" y2="-646.0283"><stop offset="0" stop-color="#fcf6e8"/><stop offset="1" stop-color="#f8edd8"/></linearGradient>
+<filter id="shadow-0" filterUnits="userSpaceOnUse" x="-50" y="-50" width="1700" height="740" color-interpolation-filters="sRGB"><feDropShadow dx="-3.7735" dy="-3.2803" stdDeviation="7.68" flood-color="#101a14" flood-opacity="0.18"/></filter>
+<linearGradient id="gradient-0" gradientUnits="userSpaceOnUse" x1="-39.7556" y1="1286.0283" x2="1639.7556" y2="-646.0283"><stop offset="0" stop-color="#f9f1df"/><stop offset="1" stop-color="#ecd7af"/></linearGradient>
+<filter id="shadow-1" filterUnits="userSpaceOnUse" x="-50" y="-50" width="1700" height="740" color-interpolation-filters="sRGB"><feDropShadow dx="-3.7735" dy="-3.2803" stdDeviation="7.68" flood-color="#101a14" flood-opacity="0.18"/></filter>
+<linearGradient id="gradient-1" gradientUnits="userSpaceOnUse" x1="-39.7556" y1="1286.0283" x2="1639.7556" y2="-646.0283"><stop offset="0" stop-color="#f0dfbe"/><stop offset="1" stop-color="#e2c48e"/></linearGradient>
+<filter id="shadow-2" filterUnits="userSpaceOnUse" x="-50" y="-50" width="1700" height="740" color-interpolation-filters="sRGB"><feDropShadow dx="-3.7735" dy="-3.2803" stdDeviation="7.68" flood-color="#101a14" flood-opacity="0.18"/></filter>
+<linearGradient id="gradient-2" gradientUnits="userSpaceOnUse" x1="-39.7556" y1="1286.0283" x2="1639.7556" y2="-646.0283"><stop offset="0" stop-color="#e7cc9c"/><stop offset="1" stop-color="#d9b26a"/></linearGradient>
+<filter id="shadow-3" filterUnits="userSpaceOnUse" x="-50" y="-50" width="1700" height="740" color-interpolation-filters="sRGB"><feDropShadow dx="-3.7735" dy="-3.2803" stdDeviation="7.68" flood-color="#101a14" flood-opacity="0.18"/></filter>
+<linearGradient id="gradient-3" gradientUnits="userSpaceOnUse" x1="-39.7556" y1="1286.0283" x2="1639.7556" y2="-646.0283"><stop offset="0" stop-color="#ddba7a"/><stop offset="1" stop-color="#d6ad60"/></linearGradient></defs>
+<g style="isolation:isolate"><rect width="1600" height="640" fill="url(#background)"/>
+<path d="M-275.1891 928.8051 L-36.4435 552.3855 L272.8448 441.0553 L454.933 -13.5996 L691.4516 -304.8223 L923.439 -517.0663 L1299.4436 -789.293 L2522.2309 273.6598 L993.799 2031.9196 Z" fill="url(#gradient-0)" filter="url(#shadow-0)"/>
+<path d="M-94.5287 1085.8508 L32.3496 784.1694 L517.3151 493.9206 L656.101 194.3503 L987.161 -43.3759 L1136.5932 -467.9769 L1445.9777 -661.9129 L2522.2309 273.6598 L993.799 2031.9196 Z" fill="url(#gradient-1)" filter="url(#shadow-1)"/>
+<path d="M108.5682 1262.4002 L393.445 1059.6551 L770.3651 798.4206 L817.0772 398.785 L1115.0501 150.906 L1417.3979 -197.6243 L1775.5324 -375.4353 L2522.2309 273.6598 L993.799 2031.9196 Z" fill="url(#gradient-2)" filter="url(#shadow-2)"/>
+<path d="M473.8403 1579.9264 L608.2151 1256.5356 L889.8752 971.1677 L1160.7172 641.0441 L1410.1015 396.9927 L1648.2704 54.6069 L1824.8983 -332.5221 L2522.2309 273.6598 L993.799 2031.9196 Z" fill="url(#gradient-3)" filter="url(#shadow-3)"/></g>
+</svg>
